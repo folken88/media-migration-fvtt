@@ -7,6 +7,7 @@
   - Best-guesses ambiguous filenames from the owning document's context and logs the guess.
   - Covers actors + embedded items, world items, journals (entry image, image pages, and `<img>` in text pages), and scenes (background/foreground/tokens).
   - Chat + console report: *N repaired · M best-guessed · K unmatched*.
+- **`media-optimizer` is no longer a hard requirement** — it's only relevant to the WebP Migration tool, so the module now installs and runs standalone for the repair tool.
 - Updated manifest (verified Foundry v13), resolved leftover README merge-conflict markers, moved project to the `media-migration-fvtt` repo.
 
 ## 1.0.0
