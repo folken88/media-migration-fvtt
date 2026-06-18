@@ -1,0 +1,34 @@
+{
+  "id": "media-migration",
+  "title": "Media Migration",
+  "description": "GM tools for image references: migrate entities to WebP, and repair broken image links by re-pointing missing files to their current location.",
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "10",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Tobias Merriman"
+    }
+  ],
+  "esmodules": [
+    "scripts/media-migration.js"
+  ],
+  "templates": [
+    "templates/migration-form.html",
+    "templates/repair-form.html"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "media-optimizer",
+        "type": "module"
+      }
+    ]
+  },
+  "url": "https://github.com/folken88/media-migration-fvtt",
+  "manifest": "https://github.com/folken88/media-migration-fvtt/releases/latest/download/module.json",
+  "download": "https://github.com/folken88/media-migration-fvtt/releases/latest/download/module.zip",
+  "license": "MIT"
+}

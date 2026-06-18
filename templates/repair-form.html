@@ -1,0 +1,15 @@
+<form autocomplete="off" class="media-migration">
+    <div class="form-group" style="display:block">
+        <p>Scans this world for image references whose file is <b>missing</b> (broken links / blank squares) and re-points them to where the file actually lives now — e.g. when a module author moves images into subfolders.</p>
+        <p>It only changes paths that are <b>currently broken</b>, so working images are never touched. Still, <b>back up your world first</b> as insurance.</p>
+    </div>
+    <div class="form-group">
+        <label class="checkbox">
+            <input type="checkbox" name="deepSearch" />
+            Deep search (also look across other modules — slower)
+        </label>
+    </div>
+    <footer class="sheet-footer flexrow">
+        <button type="submit"><i class="fas fa-wrench"></i> Begin Repair</button>
+    </footer>
+</form>
